@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { MAX_SECONDS } from './config'
-import { dailyQuestions, hue, type Face, type Question } from './model'
+import { dailyQuestions, hue, Q, type Face, type Question } from './model'
 import { rpc, say, upload } from './api'
 import { get, refresh } from './store'
 import { Icon, Sign } from './ui'
 const mime = () => ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp8,opus', 'video/webm'].find(t => typeof MediaRecorder !== 'undefined' && MediaRecorder.isTypeSupported(t)) ?? ''
 type Take = { clear: Blob; blur: Blob | null; cu: string; bu: string }
-export function Recorder({ first, onClose, onDone }: { first: boolean; onClose: () => void; onDone: (status: string) => void }) {
+export function Recorder({ start: startWith, first, onClose, onDone }: { start?: string; first: boolean; onClose: () => void; onDone: (status: string) => void }) {
   const [q, setQ] = useState<Question | null>(null), [cam, setCam] = useState<'off' | 'ask' | 'on' | 'no'>('off'), [left, setLeft] = useState<number | null>(null), [take, setTake] = useState<Take | null>(null), [face, setFace] = useState<Face | null>(null), [busy, setBusy] = useState(''), [bad, setBad] = useState('')
   const live = useRef<HTMLVideoElement>(null), stream = useRef<MediaStream | null>(null), stop = useRef<() => void>(() => { }), gone = useRef(false), made = useRef<{ id: string; face: Face } | null>(null)
   const off = () => { stream.current?.getTracks().forEach(t => t.stop()); stream.current = null }
@@ -16,6 +16,7 @@ export function Recorder({ first, onClose, onDone }: { first: boolean; onClose: 
     setQ(x); setCam('ask')
     try { const m = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 540 }, height: { ideal: 960 }, frameRate: { ideal: 24, max: 30 } }, audio: true }); if (gone.current) return m.getTracks().forEach(t => t.stop()); if (!mime()) throw 0; stream.current = m; setCam('on') } catch { off(); setCam('no') }
   }
+  useEffect(() => { if (startWith) start(Q[startWith]) }, [])
   const record = () => {
     const m = stream.current!, v = live.current!, type = mime(), parts: [Blob[], Blob[]] = [[], []], recs: MediaRecorder[] = []
     const opt = { mimeType: type, videoBitsPerSecond: 600_000, audioBitsPerSecond: 48_000 }

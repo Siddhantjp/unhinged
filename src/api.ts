@@ -14,15 +14,16 @@ export async function rpc<T = unknown>(fn: string, args?: Record<string, unknown
 
 // Private videos open through links that expire after an hour.
 const urls = new Map<string, { u: string; till: number }>()
+const local = (p: string) => p.startsWith('./')
 export async function sign(paths: string[]) {
-  const need = [...new Set(paths)].filter(p => (urls.get(p)?.till ?? 0) < Date.now()); if (!need.length) return
+  const need = [...new Set(paths)].filter(p => !local(p) && (urls.get(p)?.till ?? 0) < Date.now()); if (!need.length) return
   const { data } = await sb.storage.from('scenes').createSignedUrls(need, 3600)
   data?.forEach(d => { if (d.signedUrl && d.path) urls.set(d.path, { u: d.signedUrl, till: Date.now() + 50 * 60e3 }) })
 }
 /** undefined while loading, null when it can't be opened */
 export function useUrl(path?: string | null) {
-  const [u, setU] = useState<string | null | undefined>(() => path ? urls.get(path)?.u : null)
-  useEffect(() => { let live = true; if (!path) { setU(null); return } setU(urls.get(path)?.u); sign([path]).then(() => live && setU(urls.get(path)?.u ?? null)); return () => { live = false } }, [path])
+  const [u, setU] = useState<string | null | undefined>(() => path && local(path) ? path : path ? urls.get(path)?.u : null)
+  useEffect(() => { let live = true; if (!path || local(path)) { setU(path || null); return } setU(urls.get(path)?.u); sign([path]).then(() => live && setU(urls.get(path)?.u ?? null)); return () => { live = false } }, [path])
   return u
 }
 export const forgetUrls = () => urls.clear()

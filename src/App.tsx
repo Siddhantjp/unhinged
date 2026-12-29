@@ -10,7 +10,7 @@ import { You } from './You'
 import { Desk } from './Desk'
 type Tab = 'scenes' | 'replies' | 'you'
 export default function App() {
-  const st = useStore(), s = st.s, [tab, setTab] = useState<Tab>('scenes'), [rec, setRec] = useState(false), [desk, setDesk] = useState(false), [chat, setChat] = useState<string | null>(null), [note, setNote] = useState(''), timer = useRef(0), before = useRef<{ i: number; m: number } | null>(null)
+  const st = useStore(), s = st.s, [tab, setTab] = useState<Tab>('scenes'), [rec, setRec] = useState<boolean | string>(false), [desk, setDesk] = useState(false), [chat, setChat] = useState<string | null>(null), [note, setNote] = useState(''), timer = useRef(0), before = useRef<{ i: number; m: number } | null>(null)
   const toast = (t: string) => { setNote(t); clearTimeout(timer.current); timer.current = window.setTimeout(() => setNote(''), 4200) }
   useEffect(() => {
     if (!ready) return
@@ -30,9 +30,9 @@ export default function App() {
   else if (st.phase === 'refused' || st.phase === 'banned') view = <Closed />
   else if (st.phase === 'join' || !s) view = <Join />
   else if (desk && st.admin) view = <Desk onBack={() => setDesk(false)} toast={toast} />
-  else if (rec || !s.mine.some(x => x.status !== 'rejected') && tab === 'scenes') view = <Recorder first={!s.mine.length} onClose={() => { setRec(false); setTab(s.mine.length ? 'you' : 'scenes') }} onDone={x => { setRec(false); toast(x === 'live' ? 'Your scene is up.' : "Posted. It'll go up once it's been checked.") }} />
+  else if (rec || !s.mine.some(x => x.status !== 'rejected') && tab === 'scenes') view = <Recorder start={typeof rec === 'string' ? rec : undefined} first={!s.mine.length} onClose={() => { setRec(false); setTab(s.mine.length ? 'you' : 'scenes') }} onDone={x => { setRec(false); toast(x === 'live' ? 'Your scene is up.' : "Posted. It'll go up once it's been checked.") }} />
   else if (m) view = <Chat key={m.id} m={m} onBack={() => setChat(null)} toast={toast} />
-  else view = <><main className="view">{tab === 'scenes' && <Feed toast={toast} />}{tab === 'replies' && <Inbox open={setChat} toast={toast} />}{tab === 'you' && <You toast={toast} record={() => setRec(true)} desk={() => setDesk(true)} />}</main>
+  else view = <><main className="view">{tab === 'scenes' && <Feed toast={toast} answer={setRec} />}{tab === 'replies' && <Inbox open={setChat} toast={toast} />}{tab === 'you' && <You toast={toast} record={() => setRec(true)} desk={() => setDesk(true)} />}</main>
     <nav className="tabs" aria-label="Main"><button aria-current={tab === 'scenes' ? 'page' : undefined} onClick={() => setTab('scenes')}><Icon n="scenes" />Scenes</button><button className="make" onClick={() => setRec(true)}><Icon n="plus" size={24} /><span>Make a scene</span></button>
       <button aria-current={tab === 'replies' ? 'page' : undefined} onClick={() => setTab('replies')}><Icon n="chat" />Replies{s.incoming.length > 0 && <b className="dot" aria-label={`${s.incoming.length} waiting`}>{s.incoming.length}</b>}</button><button aria-current={tab === 'you' ? 'page' : undefined} onClick={() => setTab('you')}><Icon n="you" />You</button></nav></>
   return <div className="stage"><aside><Logo /><p>One wild question. Fifteen seconds. Twenty people a day.</p></aside><div className="phone">{view}<div className="toast" role="status" aria-live="polite">{note && <span>{note}</span>}</div></div></div>

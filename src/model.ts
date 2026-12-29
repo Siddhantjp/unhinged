@@ -3,7 +3,7 @@ export type Gender = 'woman' | 'man' | 'nonbinary'
 export type Face = 'show' | 'reveal'
 export type Question = { id: string; cat: string; text: string }
 /** A scene as the server shows it to this viewer: `file` is already the right copy, clear or blurred. */
-export type Scene = { id: string; q: string; face: Face; owner: string; name: string; age: number; city: string; file: string }
+export type Scene = { id: string; q: string; face: Face; owner: string; name: string; age: number; city: string; file: string; sample?: boolean }
 export type Mine = { id: string; q: string; face: Face; status: 'pending' | 'live' | 'held' | 'rejected'; has_blur: boolean }
 export type Me = { id: string; name: string; age: number; gender: Gender; want: Gender[]; city: string; paused: boolean; public_key: string | null; key_backup: string | null }
 export type Cipher = { id: number; sender: string; iv: string; ct: string; at?: string }

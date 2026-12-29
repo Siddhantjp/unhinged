@@ -1,0 +1,6 @@
+{
+  // Cloudflare: serve the built site as static files.
+  "name": "unhinged",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

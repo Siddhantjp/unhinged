@@ -2,6 +2,7 @@ import { useSyncExternalStore } from 'react'
 import { forgetUrls, rpc, sb, sign } from './api'
 import { codeSaved, fresh, meet, pendingCode, recover, unlock } from './crypto'
 import type { Scene, Server } from './model'
+import { sampleSeen, samples, samplesToday } from './samples'
 type Phase = 'loading' | 'offline' | 'out' | 'join' | 'refused' | 'banned' | 'in'
 type State = { phase: Phase; s: Server | null; deck: Scene[]; dealt: boolean; filter: string[]; locked: boolean; code?: string; changed: string[]; admin: boolean }
 const blank: State = { phase: 'loading', s: null, deck: [], dealt: false, filter: [], locked: false, changed: [], admin: false }
@@ -34,8 +35,8 @@ export async function unlockWith(code: string) { const m = state.s!.me, ok = awa
 export async function startFresh() { await fresh(saveKey); set({ locked: false, code: pendingCode() }); await refresh() }
 export async function savedCode() { await codeSaved(); set({ code: undefined }) }
 export async function deal(filter = state.filter, isNew = false) {
-  const deck = await rpc<Scene[]>('feed', { p_filter: filter, p_new: isNew }); await sign(deck.map(d => d.file)); set({ deck, filter, dealt: true })
+  const deck = await rpc<Scene[]>('feed', { p_filter: filter, p_new: isNew }), s = state.s!; deck.push(...samples(s.daily - s.seen - deck.length - samplesToday(), s.me.want, filter)); await sign(deck.map(d => d.file)); set({ deck, filter, dealt: true })
 }
-export function seen(id: string) { rpc<number>('mark_seen', { p_scene: id }).then(n => state.s && set({ s: { ...state.s, seen: n } })).catch(() => { /* the next refresh corrects it */ }) }
+export function seen(id: string) { if (id.startsWith('sample')) { sampleSeen(id); return set({}) } rpc<number>('mark_seen', { p_scene: id }).then(n => state.s && set({ s: { ...state.s, seen: n } })).catch(() => { /* the next refresh corrects it */ }) }
 export const dropPerson = (id: string) => set({ deck: state.deck.filter(d => d.owner !== id) })
 export async function signOut() { await sb.auth.signOut({ scope: 'local' }); forgetUrls(); await refresh() }
