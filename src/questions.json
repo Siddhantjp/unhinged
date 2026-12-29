@@ -1,0 +1,102 @@
+[
+ {
+  "id": "ick",
+  "cat": "Fight me",
+  "text": "What tiny thing gives you the instant ick?"
+ },
+ {
+  "id": "month",
+  "cat": "Chaos",
+  "text": "What's the most unhinged thing you did this month?"
+ },
+ {
+  "id": "food",
+  "cat": "Fight me",
+  "text": "Defend your worst food opinion."
+ },
+ {
+  "id": "illegal",
+  "cat": "Confess",
+  "text": "What's perfectly legal but feels illegal?"
+ },
+ {
+  "id": "redflag",
+  "cat": "Flirt",
+  "text": "What red flag do you find weirdly cute?"
+ },
+ {
+  "id": "wedding",
+  "cat": "Desi",
+  "text": "How would you get thrown out of a wedding?"
+ },
+ {
+  "id": "rishta",
+  "cat": "Desi",
+  "text": "Give us your honest rishta bio."
+ },
+ {
+  "id": "auto",
+  "cat": "Desi",
+  "text": "What has an auto driver taught you about love?"
+ },
+ {
+  "id": "google",
+  "cat": "Confess",
+  "text": "What's the last embarrassing thing you googled?"
+ },
+ {
+  "id": "villain",
+  "cat": "Chaos",
+  "text": "What's your villain origin story?"
+ },
+ {
+  "id": "hill",
+  "cat": "Fight me",
+  "text": "What pointless hill will you die on?"
+ },
+ {
+  "id": "lie",
+  "cat": "Confess",
+  "text": "What lie do you tell every single time?"
+ },
+ {
+  "id": "zombie",
+  "cat": "Chaos",
+  "text": "Zombies attack. Why should we save you?"
+ },
+ {
+  "id": "ex",
+  "cat": "Flirt",
+  "text": "What would your ex's review of you say?"
+ },
+ {
+  "id": "compliment",
+  "cat": "Flirt",
+  "text": "What's the weirdest compliment you've ever got?"
+ },
+ {
+  "id": "outfit",
+  "cat": "Flirt",
+  "text": "Show us the outfit that never fails."
+ },
+ {
+  "id": "crime",
+  "cat": "Confess",
+  "text": "What petty crime are you guilty of?"
+ },
+ {
+  "id": "date200",
+  "cat": "Flirt",
+  "text": "Plan a first date with only ₹200."
+ },
+ {
+  "id": "mum",
+  "cat": "Desi",
+  "text": "What would your mum warn me about?"
+ },
+ {
+  "id": "talent",
+  "cat": "Chaos",
+  "text": "Show off your most useless talent."
+ }
+]
