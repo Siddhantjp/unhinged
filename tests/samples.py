@@ -30,7 +30,7 @@ try:
     b=pw.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--use-fake-device-for-media-stream","--use-fake-ui-for-media-stream","--no-sandbox"])
     a=U(b,"Asha","Woman","Men");a.join();a.join2();a.record("Show my face");m=U(b,"Bilal","Man","Women");m.join();m.join2();m.record("Show my face")
     cards=m.p.locator(".card[data-id]:not(.end)");expect(cards).to_have_count(20,timeout=9000);ok("all samples say so",m.p.locator(".who strong",has_text="Sample").count()==20);ok("no replies to samples",m.p.get_by_role("button",name=re.compile("Reply to")).count()==0)
-    m.p.wait_for_function("document.querySelector('.card.on video')?.currentTime>0.3");m.p.wait_for_timeout(900);m.shot("30sample");expect(m.p.locator(".count")).to_have_text("1 of 20")
+    m.p.wait_for_function("document.querySelector('.card.on video')?.currentTime>0.3");m.p.wait_for_timeout(900);m.p.add_style_tag(content=".toast{visibility:hidden}");m.shot("30sample");expect(m.p.locator(".count")).to_have_text("1 of 20")
     sql("update scenes set status='live'");m.p.reload();expect(cards.first).to_be_visible(timeout=9000);ok("real person comes first",cards.first.get_attribute("aria-label").startswith("Asha"));ok("still 20 in all",cards.count()==19);m.p.wait_for_timeout(1500);expect(m.p.locator(".count")).to_have_text("2 of 20")
     ok("samples never reach the server",sql("select count(*) from lineup where seen")in("0","1"))
     m.p.locator(".card").nth(1).scroll_into_view_if_needed();m.p.wait_for_timeout(1200);m.b("Answer this one yourself").nth(0).click();expect(m.p.get_by_label("Start recording")).to_be_visible(timeout=15000);m.shot("31answer")

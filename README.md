@@ -1,42 +1,78 @@
 # Unhinged
 
-One wild question. Fifteen seconds. Twenty people a day.
+**One wild question. Fifteen seconds. Twenty people a day.**
 
-An invite-only dating app. People answer a question in a 15-second video, choose whether to show their face or reveal it on match, and reply to what someone said instead of swiping.
+An invite-only video dating app for people with something to say. You answer a question in a 15-second video, called a scene. Others reply to what you said instead of swiping on how you look.
 
-## Setup
+**[Open the app](https://unhinged.siddhantjp-05.workers.dev)** (best on a phone, invite code needed)
 
-You need a free Supabase project and any free static host.
+![Welcome screen, daily questions, the feed and an encrypted chat](docs/screens.png)
 
-1. **Database.** In Supabase, open the SQL editor, paste all of `supabase/1-setup.sql` and run it once.
-2. **Sign-ups.** In Authentication, under Email, turn off "Confirm email" unless you have added your own email (SMTP) service.
-3. **Invite code.** Edit and run part A of `supabase/2-invites-and-admin.sql`.
-4. **Connect the app.** Put your project URL, publishable key and contact details in `public/config.js`. Never use the secret or `service_role` key.
-5. **Host it.** Build command `npm run build`, output folder `dist`. The site must be on https or phones will block the camera.
-6. **Make yourself the reviewer.** Join through the app, then run part B of `supabase/2-invites-and-admin.sql`. The review desk appears under You.
+## What it does
 
-To run it on a computer: `npm install`, then `npm run dev`.
+- **Answer, don't pose.** Three questions a day, recorded in the app. No uploads from the gallery.
+- **Choose when to be seen.** Show your face straight away, or keep it blurred until you match.
+- **Twenty scenes a day.** Five replies a day, so people read before they write.
+- **Pick your questions.** Filter the feed by question, or shuffle it.
+- **Private chats.** Messages after a match are end-to-end encrypted.
+- **Safety tools.** Report, block, unmatch, pause and delete your account from inside the app.
+
+## Built with
+
+| Part | Technology |
+| --- | --- |
+| App | React, TypeScript, Vite |
+| Accounts, database, video storage | Supabase (Postgres) |
+| Encryption | Web Crypto: ECDH P-256, HKDF, AES-256-GCM |
+| Hosting | Cloudflare |
 
 ## How it works
 
-- **Rules live in the database.** Tables are closed. The app can only call the functions in `1-setup.sql`, which enforce age, invites, 20 scenes and 5 replies a day, and who can see a face.
-- **Videos** sit in a private bucket. Each one opens through a link that expires after an hour, and only for people allowed to see it. The blurred copy is made on the phone from a few pixels per frame.
-- **Chats are end-to-end encrypted.** Each phone makes an ECDH P-256 key pair. Messages use AES-256-GCM with a key derived for that chat. The server stores ciphertext, and can still see who chats and when. A recovery code, shown once, opens old chats on a new phone. There is no forward secrecy: someone who gets a person's private key could read that person's stored messages. Compare the safety number to rule out an impostor. This has not had an independent security audit.
-- **First replies are not encrypted**, so they can be screened for contact details.
-- **Sample scenes** fill the feed while few people have posted. They come after every real scene, are always marked "Sample" and can't be replied to. Set `samples` to `false` in `public/config.js` to turn them off.
-- **Scenes go up straight away.** A report of nudity, impersonation or someone under 18 hides a scene at once and sends it to the review desk. To check every scene first, set `review_required` to `true` in `public.settings` and update the wording in `src/Legal.tsx` and `src/Onboarding.tsx`.
+- **The rules live in the database.** Every table is closed to the browser. The app can only call a fixed set of database functions, and those enforce age, invites, daily limits, blocks and who can see a face.
+- **Videos are private.** Each one opens through a link that expires after an hour, and only for people allowed to see it. The blurred copy is made on the phone, from a few pixels per frame.
+- **The server can't read chats.** Each phone makes its own keys and the server stores only encrypted text. It can see who chats and when. First replies aren't encrypted, so they can be screened for contact details.
+- **Reports act fast.** A report of nudity, impersonation or someone under 18 hides the scene at once and sends it to the review desk.
+- **Sample scenes keep early feeds lively.** They are computer-made, always marked "Sample", can't be replied to, and come after every real scene.
 
-## Known limits
+## Project layout
 
-- No password reset until you connect an email service in Supabase.
-- Age is self-declared. There is no ID or selfie check.
-- No push notifications. The app checks for news every 15 seconds while it's open.
-- Free Supabase projects pause after a week without activity.
+```
+src/        the app: screens, state, encryption
+supabase/   database setup, access rules, invites
+public/     settings, icons, sample scenes
+tests/      security and end-to-end tests
+```
 
-## Before a public launch
+## Run it yourself
 
-Have a lawyer read the rules and privacy text in `src/Legal.tsx`, name a Grievance Officer, arrange cover so urgent reports are handled within 2 hours, add a real age check, and clear the name, since it contains the name of another dating app.
+1. Create a Supabase project. In the SQL editor, run `supabase/1-setup.sql`.
+2. In Authentication, under Email, turn off "Confirm email", or connect an email service.
+3. Create an invite code with part A of `supabase/2-invites-and-admin.sql`.
+4. Put your project URL and publishable key in `public/config.js`. Never use the secret key.
+5. Run `npm install`, then `npm run dev`.
+
+To deploy, connect the repository to Cloudflare with the build command `npm run build` and the deploy command `npx wrangler deploy`.
+
+To open the review desk, join through the app and run part B of `supabase/2-invites-and-admin.sql`.
 
 ## Tests
 
-`tests/rules.mjs` attacks the back end directly. `tests/walk.py` takes two people and a reviewer through the whole app. `tests/run.sh` runs both against a local Postgres, PostgREST and auth server; set `STACK_DIR` to the folder holding those binaries.
+- `tests/rules.mjs` makes 87 checks against the back end, including attempts to break its access rules.
+- `tests/walk.py` takes two people and a reviewer through the whole app, from joining to deleting an account.
+- `tests/samples.py` checks that sample scenes are marked and stay behind real ones.
+
+`tests/run.sh` runs all three against a local back end. Set `STACK_DIR` to a folder holding the PostgREST and Supabase Auth binaries.
+
+## Status and roadmap
+
+Unhinged is an invite-only pilot. Planned before a public launch:
+
+- Age and selfie verification (age is self-declared today)
+- Password reset by email
+- Push notifications
+- An independent security audit, and forward secrecy for chats
+- Legal review of the terms and privacy notes, a named Grievance Officer, and a trademark check on the name
+
+## Credits
+
+Sample scenes use Microsoft Rocketbox avatars (MIT). Full credits are in [`public/samples/credits.txt`](public/samples/credits.txt).

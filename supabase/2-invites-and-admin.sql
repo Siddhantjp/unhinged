@@ -1,6 +1,6 @@
 -- Run each part on its own in the Supabase SQL editor.
 
--- A. Make an invite code before anyone joins. Change the code and how many people may use it.
+-- A. Make an invite code before anyone joins. Pick your own code and how many people may use it.
 insert into public.invites (code, uses_left, note) values ('CHANGE-ME', 25, 'first group');
 
 -- B. After you've joined the app yourself, make your own account a reviewer. Use the email you joined with.

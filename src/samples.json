@@ -1,1010 +1,998 @@
 [
-{
-"n": "001",
-"q": "ick",
-"g": "woman",
-"text": "Saying 'pocket friendly' about a date. I am not a phone plan."
-},
-{
-"n": "002",
-"q": "ick",
-"g": "nonbinary",
-"text": "Running for the metro with a backpack bouncing. I cannot recover."
-},
-{
-"n": "005",
-"q": "ick",
-"g": "woman",
-"text": "Snapping fingers at a waiter. I've already left the restaurant."
-},
-{
-"n": "006",
-"q": "ick",
-"g": "woman",
-"text": "Using speakerphone in a lift. We were all there, Rakesh."
-},
-{
-"n": "007",
-"q": "ick",
-"g": "woman",
-"text": "Ankle socks with sandals. Pick a season."
-},
-{
-"n": "008",
-"q": "ick",
-"g": "woman",
-"text": "When they call themselves a foodie and order plain pasta."
-},
-{
-"n": "009",
-"q": "ick",
-"g": "nonbinary",
-"text": "Someone waving back at a person who wasn't waving at them. It's me. I'm the ick."
-},
-{
-"n": "010",
-"q": "ick",
-"g": "nonbinary",
-"text": "Wet handshake. No eye contact. Full horror film."
-},
-{
-"n": "011",
-"q": "ick",
-"g": "woman",
-"text": "Saying 'no offence' and then committing a crime."
-},
-{
-"n": "012",
-"q": "ick",
-"g": "woman",
-"text": "A gym selfie with the caption 'grind'. Grind what? Coffee?"
-},
-{
-"n": "013",
-"q": "month",
-"g": "man",
-"text": "Went to a stranger's housewarming. Stayed for dinner. Got leftovers."
-},
-{
-"n": "014",
-"q": "month",
-"g": "man",
-"text": "Cut my own fringe at 2 am. We don't discuss the results."
-},
-{
-"n": "015",
-"q": "month",
-"g": "man",
-"text": "Booked a trek to impress someone. I get tired on escalators."
-},
-{
-"n": "016",
-"q": "month",
-"g": "nonbinary",
-"text": "Learnt the whole choreography for a wedding I wasn't invited to."
-},
-{
-"n": "017",
-"q": "month",
-"g": "man",
-"text": "Named every pigeon on my balcony. Gerald is a problem."
-},
-{
-"n": "018",
-"q": "month",
-"g": "man",
-"text": "Argued with a chatbot for an hour. I lost."
-},
-{
-"n": "019",
-"q": "month",
-"g": "man",
-"text": "Bought a cake that said 'Sorry for your loss' because it was half price."
-},
-{
-"n": "021",
-"q": "month",
-"g": "man",
-"text": "Joined a laughter club at 6 am. I cried."
-},
-{
-"n": "022",
-"q": "month",
-"g": "woman",
-"text": "Texted 'on my way' from the shower. In another city."
-},
-{
-"n": "023",
-"q": "month",
-"g": "woman",
-"text": "Applied for a job just to use the office coffee machine."
-},
-{
-"n": "026",
-"q": "food",
-"g": "man",
-"text": "Ketchup on dosa. I said what I said."
-},
-{
-"n": "027",
-"q": "food",
-"g": "man",
-"text": "Cold pizza is better than hot pizza. It has had time to think."
-},
-{
-"n": "030",
-"q": "food",
-"g": "nonbinary",
-"text": "Pani puri is a cold soup with extra steps."
-},
-{
-"n": "031",
-"q": "food",
-"g": "woman",
-"text": "Chai is fine. Just fine. I'll take my things and go."
-},
-{
-"n": "032",
-"q": "food",
-"g": "man",
-"text": "Mango with salt, chilli and no regrets. Even in the office."
-},
-{
-"n": "033",
-"q": "food",
-"g": "nonbinary",
-"text": "Paneer is a personality transplant for lazy cooks."
-},
-{
-"n": "034",
-"q": "food",
-"g": "woman",
-"text": "Ice cream in winter is correct. It doesn't even melt. Respect."
-},
-{
-"n": "035",
-"q": "food",
-"g": "woman",
-"text": "The crust is the best part. The rest is wet bread."
-},
-{
-"n": "037",
-"q": "illegal",
-"g": "man",
-"text": "Walking out of a shop without buying anything. I basically sprint."
-},
-{
-"n": "038",
-"q": "illegal",
-"g": "woman",
-"text": "Leaving office at the time written in my contract."
-},
-{
-"n": "040",
-"q": "illegal",
-"g": "woman",
-"text": "Using the good hotel's washroom like I'm a guest."
-},
-{
-"n": "042",
-"q": "illegal",
-"g": "man",
-"text": "Reading someone's chat over their shoulder in the metro. Dump him, Neha."
-},
-{
-"n": "044",
-"q": "illegal",
-"g": "woman",
-"text": "Peeling the plastic off a new phone. Too much power."
-},
-{
-"n": "046",
-"q": "illegal",
-"g": "woman",
-"text": "Sleeping at 8 pm like a Victorian child."
-},
-{
-"n": "047",
-"q": "illegal",
-"g": "man",
-"text": "Parking perfectly and having nobody see it."
-},
-{
-"n": "048",
-"q": "illegal",
-"g": "nonbinary",
-"text": "Opening the big packet of chips and not sharing."
-},
-{
-"n": "049",
-"q": "redflag",
-"g": "man",
-"text": "Gets unreasonably competitive at Ludo. Yes. Destroy me."
-},
-{
-"n": "050",
-"q": "redflag",
-"g": "woman",
-"text": "Sends voice notes longer than podcasts. I bring snacks."
-},
-{
-"n": "053",
-"q": "redflag",
-"g": "man",
-"text": "Laughs at their own joke before finishing it."
-},
-{
-"n": "054",
-"q": "redflag",
-"g": "woman",
-"text": "Arrives forty minutes early and denies it."
-},
-{
-"n": "056",
-"q": "redflag",
-"g": "man",
-"text": "Talks to street dogs in a completely different voice."
-},
-{
-"n": "058",
-"q": "redflag",
-"g": "man",
-"text": "Overexplains a movie while the movie is playing."
-},
-{
-"n": "059",
-"q": "redflag",
-"g": "woman",
-"text": "Has a spreadsheet for everything. Including me, hopefully."
-},
-{
-"n": "060",
-"q": "redflag",
-"g": "man",
-"text": "Holds a grudge against one specific pigeon."
-},
-{
-"n": "062",
-"q": "wedding",
-"g": "man",
-"text": "Starting a second queue at the paneer counter. For profit."
-},
-{
-"n": "068",
-"q": "wedding",
-"g": "man",
-"text": "Reviewing the buffet live, with a microphone."
-},
-{
-"n": "069",
-"q": "wedding",
-"g": "man",
-"text": "Telling the uncle his dance step has a name, and it's 'lawnmower'."
-},
-{
-"n": "071",
-"q": "wedding",
-"g": "woman",
-"text": "Taking the centrepiece home. And the table."
-},
-{
-"n": "072",
-"q": "wedding",
-"g": "man",
-"text": "Doing the entry song before the couple. With smoke."
-},
-{
-"n": "073",
-"q": "rishta",
-"g": "man",
-"text": "Homely, but only because I hate traffic."
-},
-{
-"n": "074",
-"q": "rishta",
-"g": "man",
-"text": "Can make round rotis. Emotionally, still a square."
-},
-{
-"n": "075",
-"q": "rishta",
-"g": "woman",
-"text": "Settled abroad in my head since 2019."
-},
-{
-"n": "076",
-"q": "rishta",
-"g": "man",
-"text": "Fair, as in I split the bill to the last rupee."
-},
-{
-"n": "077",
-"q": "rishta",
-"g": "man",
-"text": "Own house. In a video game. Sea view."
-},
-{
-"n": "079",
-"q": "rishta",
-"g": "man",
-"text": "Good family. I'm the plot twist."
-},
-{
-"n": "080",
-"q": "rishta",
-"g": "woman",
-"text": "Wheatish, slim, and one group chat away from collapse."
-},
-{
-"n": "081",
-"q": "rishta",
-"g": "woman",
-"text": "Six figure salary, if you count the decimal places."
-},
-{
-"n": "083",
-"q": "rishta",
-"g": "nonbinary",
-"text": "Cooks well. Cleans never. Transparent since birth."
-},
-{
-"n": "084",
-"q": "rishta",
-"g": "man",
-"text": "Adjusting nature. Mostly the fan speed."
-},
-{
-"n": "085",
-"q": "auto",
-"g": "man",
-"text": "If they say 'meter is broken', so is their commitment."
-},
-{
-"n": "086",
-"q": "auto",
-"g": "man",
-"text": "Not everyone is going your way. Ask before you sit."
-},
-{
-"n": "089",
-"q": "auto",
-"g": "woman",
-"text": "Hold on tight at the turns. Don't scream. He can smell fear."
-},
-{
-"n": "091",
-"q": "auto",
-"g": "man",
-"text": "Real love is waiting outside and not honking."
-},
-{
-"n": "093",
-"q": "auto",
-"g": "man",
-"text": "He had his wife's photo by the mirror. My standards doubled."
-},
-{
-"n": "094",
-"q": "auto",
-"g": "man",
-"text": "There's always another one. It will also refuse."
-},
-{
-"n": "095",
-"q": "auto",
-"g": "nonbinary",
-"text": "No change? Then don't expect me to change either."
-},
-{
-"n": "096",
-"q": "auto",
-"g": "man",
-"text": "He asked if I'd eaten. I nearly proposed."
-},
-{
-"n": "097",
-"q": "google",
-"g": "woman",
-"text": "'Can plants tell if I'm sad.' They can. Mine left."
-},
-{
-"n": "098",
-"q": "google",
-"g": "man",
-"text": "'How to look busy.' At work. On the work laptop."
-},
-{
-"n": "100",
-"q": "google",
-"g": "woman",
-"text": "'How to boil egg.' I have a master's degree."
-},
-{
-"n": "101",
-"q": "google",
-"g": "man",
-"text": "My own name. Someone else with it is thriving."
-},
-{
-"n": "103",
-"q": "google",
-"g": "woman",
-"text": "'How long can you hold a pose before it's weird.'"
-},
-{
-"n": "105",
-"q": "google",
-"g": "woman",
-"text": "'Why does my knee sound like bubble wrap.'"
-},
-{
-"n": "106",
-"q": "google",
-"g": "woman",
-"text": "'How to fold a fitted sheet.' I now sleep on a ball."
-},
-{
-"n": "108",
-"q": "google",
-"g": "woman",
-"text": "'Can you be allergic to Mondays.' Asking medically."
-},
-{
-"n": "109",
-"q": "villain",
-"g": "nonbinary",
-"text": "They said 'we'll split it equally'. I had water."
-},
-{
-"n": "110",
-"q": "villain",
-"g": "nonbinary",
-"text": "My brother ate the last piece and blamed the dog. We had no dog."
-},
-{
-"n": "111",
-"q": "villain",
-"g": "woman",
-"text": "Teacher said 'the bell doesn't dismiss you'. I've been free ever since."
-},
-{
-"n": "112",
-"q": "villain",
-"g": "man",
-"text": "I lent someone a pen in 2014. I know where they live."
-},
-{
-"n": "116",
-"q": "villain",
-"g": "woman",
-"text": "I said 'good morning' to a full lift. Silence."
-},
-{
-"n": "117",
-"q": "villain",
-"g": "nonbinary",
-"text": "They changed the recipe of my favourite biscuit."
-},
-{
-"n": "118",
-"q": "villain",
-"g": "woman",
-"text": "The group project. Four people. One me."
-},
-{
-"n": "119",
-"q": "villain",
-"g": "woman",
-"text": "I waved. They were on the phone. I moved cities."
-},
-{
-"n": "120",
-"q": "villain",
-"g": "man",
-"text": "The waiter said 'enjoy your meal'. I said 'you too'. I never healed."
-},
-{
-"n": "121",
-"q": "hill",
-"g": "man",
-"text": "The window seat controls the window. That's the law."
-},
-{
-"n": "122",
-"q": "hill",
-"g": "man",
-"text": "Socks to bed are a love language."
-},
-{
-"n": "123",
-"q": "hill",
-"g": "man",
-"text": "A group of three is a crowd and a crowd needs a leader. Me."
-},
-{
-"n": "125",
-"q": "hill",
-"g": "man",
-"text": "The middle seat gets both armrests. It's called justice."
-},
-{
-"n": "127",
-"q": "hill",
-"g": "man",
-"text": "You don't 'just rest your eyes'. You slept through my movie."
-},
-{
-"n": "129",
-"q": "hill",
-"g": "man",
-"text": "Toilet paper goes over. Bucket wins anyway."
-},
-{
-"n": "130",
-"q": "hill",
-"g": "woman",
-"text": "Monsoon is overrated. I own one pair of shoes."
-},
-{
-"n": "131",
-"q": "hill",
-"g": "woman",
-"text": "If I show you a video, you watch my face, no. You watch the video."
-},
-{
-"n": "132",
-"q": "hill",
-"g": "man",
-"text": "Sunday starts at noon. Everything before is a rumour."
-},
-{
-"n": "133",
-"q": "lie",
-"g": "nonbinary",
-"text": "'Five minutes away.' I am in a towel."
-},
-{
-"n": "135",
-"q": "lie",
-"g": "woman",
-"text": "'I'm not hungry.' Then I eat yours. All of it."
-},
-{
-"n": "139",
-"q": "lie",
-"g": "woman",
-"text": "'It was on sale.' It was not. It was on me."
-},
-{
-"n": "140",
-"q": "lie",
-"g": "man",
-"text": "'I'm a morning person.' I'm barely a person."
-},
-{
-"n": "142",
-"q": "lie",
-"g": "nonbinary",
-"text": "'I'm fine with anything.' I have already chosen in my heart."
-},
-{
-"n": "144",
-"q": "lie",
-"g": "woman",
-"text": "'One episode.' The sun came up. We made eye contact."
-},
-{
-"n": "145",
-"q": "zombie",
-"g": "man",
-"text": "I can reheat anything. Even morale."
-},
-{
-"n": "146",
-"q": "zombie",
-"g": "man",
-"text": "I walk slowly. They'll catch me first. You're welcome."
-},
-{
-"n": "147",
-"q": "zombie",
-"g": "woman",
-"text": "I've been avoiding people for years. I'm trained."
-},
-{
-"n": "148",
-"q": "zombie",
-"g": "woman",
-"text": "I carry snacks at all times. I am the supply chain."
-},
-{
-"n": "149",
-"q": "zombie",
-"g": "man",
-"text": "I can bargain with anyone. Even them."
-},
-{
-"n": "150",
-"q": "zombie",
-"g": "woman",
-"text": "My mother packed the bag. We'll survive until 2060."
-},
-{
-"n": "151",
-"q": "zombie",
-"g": "man",
-"text": "I know every shortcut in this city and three fake ones."
-},
-{
-"n": "153",
-"q": "zombie",
-"g": "man",
-"text": "I scream at a pitch only zombies hate."
-},
-{
-"n": "156",
-"q": "zombie",
-"g": "woman",
-"text": "I won't be useful, but I'll be very funny about it."
-},
-{
-"n": "157",
-"q": "ex",
-"g": "man",
-"text": "Two stars. Great ambience. Kitchen always closed."
-},
-{
-"n": "158",
-"q": "ex",
-"g": "man",
-"text": "Funny. Exhausting. Would recommend with a helmet."
-},
-{
-"n": "159",
-"q": "ex",
-"g": "woman",
-"text": "Came for the dimples. Left because of the playlists."
-},
-{
-"n": "160",
-"q": "ex",
-"g": "man",
-"text": "Five stars for the dog. The dog wasn't even theirs."
-},
-{
-"n": "161",
-"q": "ex",
-"g": "woman",
-"text": "Arrived late, apologised beautifully, arrived late again."
-},
-{
-"n": "164",
-"q": "ex",
-"g": "man",
-"text": "Excellent hugs. Terrible parking."
-},
-{
-"n": "165",
-"q": "ex",
-"g": "woman",
-"text": "The service was warm. The feet were freezing."
-},
-{
-"n": "168",
-"q": "ex",
-"g": "woman",
-"text": "Would visit again. Have been told not to."
-},
-{
-"n": "169",
-"q": "compliment",
-"g": "woman",
-"text": "'You have the energy of a substitute teacher.' I think about it daily."
-},
-{
-"n": "171",
-"q": "compliment",
-"g": "woman",
-"text": "'You'd survive in a small village.' Thank you, uncle."
-},
-{
-"n": "172",
-"q": "compliment",
-"g": "woman",
-"text": "'You smell like a clean library.' Marry me."
-},
-{
-"n": "173",
-"q": "compliment",
-"g": "woman",
-"text": "'Your laugh sounds expensive.' It's free, actually."
-},
-{
-"n": "174",
-"q": "compliment",
-"g": "woman",
-"text": "'You look like you know where the good momos are.' I do."
-},
-{
-"n": "176",
-"q": "compliment",
-"g": "man",
-"text": "'You remind me of my favourite chair.' Honestly? Honoured."
-},
-{
-"n": "177",
-"q": "compliment",
-"g": "woman",
-"text": "'You blink very politely.'"
-},
-{
-"n": "178",
-"q": "compliment",
-"g": "woman",
-"text": "'You'd make a great ghost.' I practise."
-},
-{
-"n": "179",
-"q": "compliment",
-"g": "woman",
-"text": "'You walk like there's background music.' There is."
-},
-{
-"n": "181",
-"q": "outfit",
-"g": "man",
-"text": "Black on black on black. I look rich or recently bereaved."
-},
-{
-"n": "182",
-"q": "outfit",
-"g": "man",
-"text": "My lucky shirt. Two holes. Both from battles."
-},
-{
-"n": "184",
-"q": "outfit",
-"g": "woman",
-"text": "Linen. Wrinkled by the time I reach the door. That's the look."
-},
-{
-"n": "185",
-"q": "outfit",
-"g": "nonbinary",
-"text": "White sneakers, for the eleven minutes they stay white."
-},
-{
-"n": "187",
-"q": "outfit",
-"g": "man",
-"text": "Oversized blazer. Inside it, pyjamas. Always."
-},
-{
-"n": "190",
-"q": "outfit",
-"g": "man",
-"text": "Kurta with pockets. I have never known such power."
-},
-{
-"n": "191",
-"q": "outfit",
-"g": "man",
-"text": "Sunglasses indoors. Not for style. I haven't slept."
-},
-{
-"n": "193",
-"q": "crime",
-"g": "nonbinary",
-"text": "Pressing the 'close door' button when I see someone running."
-},
-{
-"n": "194",
-"q": "crime",
-"g": "man",
-"text": "Taking the hotel slippers. And the pen. And the other pen."
-},
-{
-"n": "195",
-"q": "crime",
-"g": "man",
-"text": "Skipping someone's story because it had twenty-six dots."
-},
-{
-"n": "196",
-"q": "crime",
-"g": "woman",
-"text": "Moving my cousin's bookmark back ten pages. Every day."
-},
-{
-"n": "197",
-"q": "crime",
-"g": "man",
-"text": "Saying 'I just missed your call' while watching it ring."
-},
-{
-"n": "198",
-"q": "crime",
-"g": "woman",
-"text": "Eating the evidence before the birthday photo."
-},
-{
-"n": "199",
-"q": "crime",
-"g": "woman",
-"text": "Using my flatmate's shampoo and refilling it with hope."
-},
-{
-"n": "200",
-"q": "crime",
-"g": "woman",
-"text": "Pretending to sleep so someone else gets the door."
-},
-{
-"n": "201",
-"q": "crime",
-"g": "nonbinary",
-"text": "Adding songs to a party playlist and voting for myself."
-},
-{
-"n": "203",
-"q": "crime",
-"g": "man",
-"text": "Laughing in a library. At a book about silence."
-},
-{
-"n": "204",
-"q": "crime",
-"g": "man",
-"text": "Returning a dabba empty. My aunt has filed a case."
-},
-{
-"n": "205",
-"q": "date200",
-"g": "man",
-"text": "Two cutting chais, one vada pav, and a serious ranking of strangers' dogs."
-},
-{
-"n": "207",
-"q": "date200",
-"g": "woman",
-"text": "Bookshop. We each pick the worst cover. Loser buys kulfi."
-},
-{
-"n": "208",
-"q": "date200",
-"g": "man",
-"text": "Sunset is free. The bhutta is forty rupees. I've done the maths."
-},
-{
-"n": "209",
-"q": "date200",
-"g": "woman",
-"text": "We go to a furniture shop and argue like we've been married nine years."
-},
-{
-"n": "211",
-"q": "date200",
-"g": "man",
-"text": "Photocopy shop. Portraits of our hands. Very romantic."
-},
-{
-"n": "212",
-"q": "date200",
-"g": "man",
-"text": "Two umbrellas, one puddle, zero dignity."
-},
-{
-"n": "213",
-"q": "date200",
-"g": "man",
-"text": "Temple food, long walk, and you tell me your worst haircut."
-},
-{
-"n": "214",
-"q": "date200",
-"g": "woman",
-"text": "A hundred for food, a hundred for the auto we'll both fight over."
-},
-{
-"n": "215",
-"q": "date200",
-"g": "nonbinary",
-"text": "We attend a flat viewing. We are not moving. The agent doesn't know."
-},
-{
-"n": "216",
-"q": "date200",
-"g": "woman",
-"text": "Sugarcane juice and a karaoke battle at a bus stop."
-},
-{
-"n": "218",
-"q": "mum",
-"g": "woman",
-"text": "'They'll say they're listening. They're not listening.'"
-},
-{
-"n": "220",
-"q": "mum",
-"g": "nonbinary",
-"text": "'That's not their real laugh. Wait for the real one.'"
-},
-{
-"n": "221",
-"q": "mum",
-"g": "man",
-"text": "'They were a very cute baby.' That's all. Then silence."
-},
-{
-"n": "222",
-"q": "mum",
-"g": "woman",
-"text": "'Whatever they told you, the scooter was my idea.'"
-},
-{
-"n": "223",
-"q": "mum",
-"g": "man",
-"text": "She won't warn you. She'll ask when you're free in March."
-},
-{
-"n": "225",
-"q": "mum",
-"g": "nonbinary",
-"text": "'They wake up at noon and call it healing.'"
-},
-{
-"n": "227",
-"q": "mum",
-"g": "man",
-"text": "'Have you eaten?' That's the warning. You won't escape."
-},
-{
-"n": "229",
-"q": "talent",
-"g": "man",
-"text": "I can tell which biscuit it is from the sound of the packet."
-},
-{
-"n": "231",
-"q": "talent",
-"g": "man",
-"text": "I can guess the lift's next floor. Wrongly, but with confidence."
-},
-{
-"n": "232",
-"q": "talent",
-"g": "man",
-"text": "I can do every railway station announcement. Your train is late."
-},
-{
-"n": "234",
-"q": "talent",
-"g": "man",
-"text": "I can peel an orange in one piece. I've never been hugged for it."
-},
-{
-"n": "235",
-"q": "talent",
-"g": "man",
-"text": "I can find the one squeaky tile in any house."
-},
-{
-"n": "236",
-"q": "talent",
-"g": "nonbinary",
-"text": "I remember everyone's childhood landline number."
-},
-{
-"n": "239",
-"q": "talent",
-"g": "man",
-"text": "I can fake a phone call so real that I cried once."
-},
-{
-"n": "240",
-"q": "talent",
-"g": "man",
-"text": "I can raise one eyebrow. The other one is jealous."
-}
+  {
+    "n": "001",
+    "q": "ick",
+    "g": "woman",
+    "text": "Saying 'pocket friendly' about a date. I am not a phone plan."
+  },
+  {
+    "n": "002",
+    "q": "ick",
+    "g": "nonbinary",
+    "text": "Running for the metro with a backpack bouncing. I cannot recover."
+  },
+  {
+    "n": "005",
+    "q": "ick",
+    "g": "woman",
+    "text": "Snapping fingers at a waiter. I've already left the restaurant."
+  },
+  {
+    "n": "006",
+    "q": "ick",
+    "g": "woman",
+    "text": "Using speakerphone in a lift. We were all there, Rakesh."
+  },
+  {
+    "n": "007",
+    "q": "ick",
+    "g": "woman",
+    "text": "Ankle socks with sandals. Pick a season."
+  },
+  {
+    "n": "008",
+    "q": "ick",
+    "g": "woman",
+    "text": "When they call themselves a foodie and order plain pasta."
+  },
+  {
+    "n": "009",
+    "q": "ick",
+    "g": "nonbinary",
+    "text": "Someone waving back at a person who wasn't waving at them. It's me. I'm the ick."
+  },
+  {
+    "n": "010",
+    "q": "ick",
+    "g": "nonbinary",
+    "text": "Wet handshake. No eye contact. Full horror film."
+  },
+  {
+    "n": "011",
+    "q": "ick",
+    "g": "woman",
+    "text": "Saying 'no offence' and then committing a crime."
+  },
+  {
+    "n": "012",
+    "q": "ick",
+    "g": "woman",
+    "text": "A gym selfie with the caption 'grind'. Grind what? Coffee?"
+  },
+  {
+    "n": "013",
+    "q": "month",
+    "g": "man",
+    "text": "Went to a stranger's housewarming. Stayed for dinner. Got leftovers."
+  },
+  {
+    "n": "014",
+    "q": "month",
+    "g": "man",
+    "text": "Cut my own fringe at 2 am. We don't discuss the results."
+  },
+  {
+    "n": "015",
+    "q": "month",
+    "g": "man",
+    "text": "Booked a trek to impress someone. I get tired on escalators."
+  },
+  {
+    "n": "016",
+    "q": "month",
+    "g": "nonbinary",
+    "text": "Learnt the whole choreography for a wedding I wasn't invited to."
+  },
+  {
+    "n": "017",
+    "q": "month",
+    "g": "man",
+    "text": "Named every pigeon on my balcony. Gerald is a problem."
+  },
+  {
+    "n": "018",
+    "q": "month",
+    "g": "man",
+    "text": "Argued with a chatbot for an hour. I lost."
+  },
+  {
+    "n": "019",
+    "q": "month",
+    "g": "man",
+    "text": "Bought a cake that said 'Sorry for your loss' because it was half price."
+  },
+  {
+    "n": "021",
+    "q": "month",
+    "g": "man",
+    "text": "Joined a laughter club at 6 am. I cried."
+  },
+  {
+    "n": "022",
+    "q": "month",
+    "g": "woman",
+    "text": "Texted 'on my way' from the shower. In another city."
+  },
+  {
+    "n": "023",
+    "q": "month",
+    "g": "woman",
+    "text": "Applied for a job just to use the office coffee machine."
+  },
+  {
+    "n": "026",
+    "q": "food",
+    "g": "man",
+    "text": "Ketchup on dosa. I said what I said."
+  },
+  {
+    "n": "027",
+    "q": "food",
+    "g": "man",
+    "text": "Cold pizza is better than hot pizza. It has had time to think."
+  },
+  {
+    "n": "030",
+    "q": "food",
+    "g": "nonbinary",
+    "text": "Pani puri is a cold soup with extra steps."
+  },
+  {
+    "n": "031",
+    "q": "food",
+    "g": "woman",
+    "text": "Chai is fine. Just fine. I'll take my things and go."
+  },
+  {
+    "n": "032",
+    "q": "food",
+    "g": "man",
+    "text": "Mango with salt, chilli and no regrets. Even in the office."
+  },
+  {
+    "n": "033",
+    "q": "food",
+    "g": "nonbinary",
+    "text": "Paneer is a personality transplant for lazy cooks."
+  },
+  {
+    "n": "034",
+    "q": "food",
+    "g": "woman",
+    "text": "Ice cream in winter is correct. It doesn't even melt. Respect."
+  },
+  {
+    "n": "035",
+    "q": "food",
+    "g": "woman",
+    "text": "The crust is the best part. The rest is wet bread."
+  },
+  {
+    "n": "037",
+    "q": "illegal",
+    "g": "man",
+    "text": "Walking out of a shop without buying anything. I basically sprint."
+  },
+  {
+    "n": "038",
+    "q": "illegal",
+    "g": "woman",
+    "text": "Leaving office at the time written in my contract."
+  },
+  {
+    "n": "040",
+    "q": "illegal",
+    "g": "woman",
+    "text": "Using the good hotel's washroom like I'm a guest."
+  },
+  {
+    "n": "042",
+    "q": "illegal",
+    "g": "man",
+    "text": "Reading someone's chat over their shoulder in the metro. Dump him, Neha."
+  },
+  {
+    "n": "044",
+    "q": "illegal",
+    "g": "woman",
+    "text": "Peeling the plastic off a new phone. Too much power."
+  },
+  {
+    "n": "046",
+    "q": "illegal",
+    "g": "woman",
+    "text": "Sleeping at 8 pm like a Victorian child."
+  },
+  {
+    "n": "047",
+    "q": "illegal",
+    "g": "man",
+    "text": "Parking perfectly and having nobody see it."
+  },
+  {
+    "n": "048",
+    "q": "illegal",
+    "g": "nonbinary",
+    "text": "Opening the big packet of chips and not sharing."
+  },
+  {
+    "n": "049",
+    "q": "redflag",
+    "g": "man",
+    "text": "Gets unreasonably competitive at Ludo. Yes. Destroy me."
+  },
+  {
+    "n": "050",
+    "q": "redflag",
+    "g": "woman",
+    "text": "Sends voice notes longer than podcasts. I bring snacks."
+  },
+  {
+    "n": "053",
+    "q": "redflag",
+    "g": "man",
+    "text": "Laughs at their own joke before finishing it."
+  },
+  {
+    "n": "054",
+    "q": "redflag",
+    "g": "woman",
+    "text": "Arrives forty minutes early and denies it."
+  },
+  {
+    "n": "056",
+    "q": "redflag",
+    "g": "man",
+    "text": "Talks to street dogs in a completely different voice."
+  },
+  {
+    "n": "058",
+    "q": "redflag",
+    "g": "man",
+    "text": "Overexplains a movie while the movie is playing."
+  },
+  {
+    "n": "059",
+    "q": "redflag",
+    "g": "woman",
+    "text": "Has a spreadsheet for everything. Including me, hopefully."
+  },
+  {
+    "n": "060",
+    "q": "redflag",
+    "g": "man",
+    "text": "Holds a grudge against one specific pigeon."
+  },
+  {
+    "n": "062",
+    "q": "wedding",
+    "g": "man",
+    "text": "Starting a second queue at the paneer counter. For profit."
+  },
+  {
+    "n": "068",
+    "q": "wedding",
+    "g": "man",
+    "text": "Reviewing the buffet live, with a microphone."
+  },
+  {
+    "n": "069",
+    "q": "wedding",
+    "g": "man",
+    "text": "Telling the uncle his dance step has a name, and it's 'lawnmower'."
+  },
+  {
+    "n": "071",
+    "q": "wedding",
+    "g": "woman",
+    "text": "Taking the centrepiece home. And the table."
+  },
+  {
+    "n": "072",
+    "q": "wedding",
+    "g": "man",
+    "text": "Doing the entry song before the couple. With smoke."
+  },
+  {
+    "n": "073",
+    "q": "rishta",
+    "g": "man",
+    "text": "Homely, but only because I hate traffic."
+  },
+  {
+    "n": "074",
+    "q": "rishta",
+    "g": "man",
+    "text": "Can make round rotis. Emotionally, still a square."
+  },
+  {
+    "n": "075",
+    "q": "rishta",
+    "g": "woman",
+    "text": "Settled abroad in my head since 2019."
+  },
+  {
+    "n": "076",
+    "q": "rishta",
+    "g": "man",
+    "text": "Fair, as in I split the bill to the last rupee."
+  },
+  {
+    "n": "077",
+    "q": "rishta",
+    "g": "man",
+    "text": "Own house. In a video game. Sea view."
+  },
+  {
+    "n": "079",
+    "q": "rishta",
+    "g": "man",
+    "text": "Good family. I'm the plot twist."
+  },
+  {
+    "n": "081",
+    "q": "rishta",
+    "g": "woman",
+    "text": "Six figure salary, if you count the decimal places."
+  },
+  {
+    "n": "083",
+    "q": "rishta",
+    "g": "nonbinary",
+    "text": "Cooks well. Cleans never. Transparent since birth."
+  },
+  {
+    "n": "084",
+    "q": "rishta",
+    "g": "man",
+    "text": "Adjusting nature. Mostly the fan speed."
+  },
+  {
+    "n": "085",
+    "q": "auto",
+    "g": "man",
+    "text": "If they say 'meter is broken', so is their commitment."
+  },
+  {
+    "n": "086",
+    "q": "auto",
+    "g": "man",
+    "text": "Not everyone is going your way. Ask before you sit."
+  },
+  {
+    "n": "089",
+    "q": "auto",
+    "g": "woman",
+    "text": "Hold on tight at the turns. Don't scream. He can smell fear."
+  },
+  {
+    "n": "091",
+    "q": "auto",
+    "g": "man",
+    "text": "Real love is waiting outside and not honking."
+  },
+  {
+    "n": "093",
+    "q": "auto",
+    "g": "man",
+    "text": "He had his wife's photo by the mirror. My standards doubled."
+  },
+  {
+    "n": "094",
+    "q": "auto",
+    "g": "man",
+    "text": "There's always another one. It will also refuse."
+  },
+  {
+    "n": "095",
+    "q": "auto",
+    "g": "nonbinary",
+    "text": "No change? Then don't expect me to change either."
+  },
+  {
+    "n": "096",
+    "q": "auto",
+    "g": "man",
+    "text": "He asked if I'd eaten. I nearly proposed."
+  },
+  {
+    "n": "097",
+    "q": "google",
+    "g": "woman",
+    "text": "'Can plants tell if I'm sad.' They can. Mine left."
+  },
+  {
+    "n": "098",
+    "q": "google",
+    "g": "man",
+    "text": "'How to look busy.' At work. On the work laptop."
+  },
+  {
+    "n": "100",
+    "q": "google",
+    "g": "woman",
+    "text": "'How to boil egg.' I have a master's degree."
+  },
+  {
+    "n": "101",
+    "q": "google",
+    "g": "man",
+    "text": "My own name. Someone else with it is thriving."
+  },
+  {
+    "n": "103",
+    "q": "google",
+    "g": "woman",
+    "text": "'How long can you hold a pose before it's weird.'"
+  },
+  {
+    "n": "105",
+    "q": "google",
+    "g": "woman",
+    "text": "'Why does my knee sound like bubble wrap.'"
+  },
+  {
+    "n": "106",
+    "q": "google",
+    "g": "woman",
+    "text": "'How to fold a fitted sheet.' I now sleep on a ball."
+  },
+  {
+    "n": "108",
+    "q": "google",
+    "g": "woman",
+    "text": "'Can you be allergic to Mondays.' Asking medically."
+  },
+  {
+    "n": "109",
+    "q": "villain",
+    "g": "nonbinary",
+    "text": "They said 'we'll split it equally'. I had water."
+  },
+  {
+    "n": "110",
+    "q": "villain",
+    "g": "nonbinary",
+    "text": "My brother ate the last piece and blamed the dog. We had no dog."
+  },
+  {
+    "n": "111",
+    "q": "villain",
+    "g": "woman",
+    "text": "Teacher said 'the bell doesn't dismiss you'. I've been free ever since."
+  },
+  {
+    "n": "112",
+    "q": "villain",
+    "g": "man",
+    "text": "I lent someone a pen in 2014. I know where they live."
+  },
+  {
+    "n": "116",
+    "q": "villain",
+    "g": "woman",
+    "text": "I said 'good morning' to a full lift. Silence."
+  },
+  {
+    "n": "117",
+    "q": "villain",
+    "g": "nonbinary",
+    "text": "They changed the recipe of my favourite biscuit."
+  },
+  {
+    "n": "118",
+    "q": "villain",
+    "g": "woman",
+    "text": "The group project. Four people. One me."
+  },
+  {
+    "n": "119",
+    "q": "villain",
+    "g": "woman",
+    "text": "I waved. They were on the phone. I moved cities."
+  },
+  {
+    "n": "120",
+    "q": "villain",
+    "g": "man",
+    "text": "The waiter said 'enjoy your meal'. I said 'you too'. I never healed."
+  },
+  {
+    "n": "121",
+    "q": "hill",
+    "g": "man",
+    "text": "The window seat controls the window. That's the law."
+  },
+  {
+    "n": "122",
+    "q": "hill",
+    "g": "man",
+    "text": "Socks to bed are a love language."
+  },
+  {
+    "n": "123",
+    "q": "hill",
+    "g": "man",
+    "text": "A group of three is a crowd and a crowd needs a leader. Me."
+  },
+  {
+    "n": "125",
+    "q": "hill",
+    "g": "man",
+    "text": "The middle seat gets both armrests. It's called justice."
+  },
+  {
+    "n": "127",
+    "q": "hill",
+    "g": "man",
+    "text": "You don't 'just rest your eyes'. You slept through my movie."
+  },
+  {
+    "n": "129",
+    "q": "hill",
+    "g": "man",
+    "text": "Toilet paper goes over. Bucket wins anyway."
+  },
+  {
+    "n": "130",
+    "q": "hill",
+    "g": "woman",
+    "text": "Monsoon is overrated. I own one pair of shoes."
+  },
+  {
+    "n": "131",
+    "q": "hill",
+    "g": "woman",
+    "text": "If I show you a video, you watch my face, no. You watch the video."
+  },
+  {
+    "n": "132",
+    "q": "hill",
+    "g": "man",
+    "text": "Sunday starts at noon. Everything before is a rumour."
+  },
+  {
+    "n": "133",
+    "q": "lie",
+    "g": "nonbinary",
+    "text": "'Five minutes away.' I am in a towel."
+  },
+  {
+    "n": "135",
+    "q": "lie",
+    "g": "woman",
+    "text": "'I'm not hungry.' Then I eat yours. All of it."
+  },
+  {
+    "n": "139",
+    "q": "lie",
+    "g": "woman",
+    "text": "'It was on sale.' It was not. It was on me."
+  },
+  {
+    "n": "140",
+    "q": "lie",
+    "g": "man",
+    "text": "'I'm a morning person.' I'm barely a person."
+  },
+  {
+    "n": "142",
+    "q": "lie",
+    "g": "nonbinary",
+    "text": "'I'm fine with anything.' I have already chosen in my heart."
+  },
+  {
+    "n": "144",
+    "q": "lie",
+    "g": "woman",
+    "text": "'One episode.' The sun came up. We made eye contact."
+  },
+  {
+    "n": "145",
+    "q": "zombie",
+    "g": "man",
+    "text": "I can reheat anything. Even morale."
+  },
+  {
+    "n": "146",
+    "q": "zombie",
+    "g": "man",
+    "text": "I walk slowly. They'll catch me first. You're welcome."
+  },
+  {
+    "n": "147",
+    "q": "zombie",
+    "g": "woman",
+    "text": "I've been avoiding people for years. I'm trained."
+  },
+  {
+    "n": "148",
+    "q": "zombie",
+    "g": "woman",
+    "text": "I carry snacks at all times. I am the supply chain."
+  },
+  {
+    "n": "149",
+    "q": "zombie",
+    "g": "man",
+    "text": "I can bargain with anyone. Even them."
+  },
+  {
+    "n": "150",
+    "q": "zombie",
+    "g": "woman",
+    "text": "My mother packed the bag. We'll survive until 2060."
+  },
+  {
+    "n": "151",
+    "q": "zombie",
+    "g": "man",
+    "text": "I know every shortcut in this city and three fake ones."
+  },
+  {
+    "n": "153",
+    "q": "zombie",
+    "g": "man",
+    "text": "I scream at a pitch only zombies hate."
+  },
+  {
+    "n": "156",
+    "q": "zombie",
+    "g": "woman",
+    "text": "I won't be useful, but I'll be very funny about it."
+  },
+  {
+    "n": "157",
+    "q": "ex",
+    "g": "man",
+    "text": "Two stars. Great ambience. Kitchen always closed."
+  },
+  {
+    "n": "158",
+    "q": "ex",
+    "g": "man",
+    "text": "Funny. Exhausting. Would recommend with a helmet."
+  },
+  {
+    "n": "159",
+    "q": "ex",
+    "g": "woman",
+    "text": "Came for the dimples. Left because of the playlists."
+  },
+  {
+    "n": "160",
+    "q": "ex",
+    "g": "man",
+    "text": "Five stars for the dog. The dog wasn't even theirs."
+  },
+  {
+    "n": "161",
+    "q": "ex",
+    "g": "woman",
+    "text": "Arrived late, apologised beautifully, arrived late again."
+  },
+  {
+    "n": "164",
+    "q": "ex",
+    "g": "man",
+    "text": "Excellent hugs. Terrible parking."
+  },
+  {
+    "n": "165",
+    "q": "ex",
+    "g": "woman",
+    "text": "The service was warm. The feet were freezing."
+  },
+  {
+    "n": "168",
+    "q": "ex",
+    "g": "woman",
+    "text": "Would visit again. Have been told not to."
+  },
+  {
+    "n": "169",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You have the energy of a substitute teacher.' I think about it daily."
+  },
+  {
+    "n": "171",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You'd survive in a small village.' Thank you, uncle."
+  },
+  {
+    "n": "172",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You smell like a clean library.' Marry me."
+  },
+  {
+    "n": "173",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'Your laugh sounds expensive.' It's free, actually."
+  },
+  {
+    "n": "174",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You look like you know where the good momos are.' I do."
+  },
+  {
+    "n": "176",
+    "q": "compliment",
+    "g": "man",
+    "text": "'You remind me of my favourite chair.' Honestly? Honoured."
+  },
+  {
+    "n": "177",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You blink very politely.'"
+  },
+  {
+    "n": "179",
+    "q": "compliment",
+    "g": "woman",
+    "text": "'You walk like there's background music.' There is."
+  },
+  {
+    "n": "181",
+    "q": "outfit",
+    "g": "man",
+    "text": "Black on black on black. I look rich or recently bereaved."
+  },
+  {
+    "n": "182",
+    "q": "outfit",
+    "g": "man",
+    "text": "My lucky shirt. Two holes. Both from battles."
+  },
+  {
+    "n": "184",
+    "q": "outfit",
+    "g": "woman",
+    "text": "Linen. Wrinkled by the time I reach the door. That's the look."
+  },
+  {
+    "n": "185",
+    "q": "outfit",
+    "g": "nonbinary",
+    "text": "White sneakers, for the eleven minutes they stay white."
+  },
+  {
+    "n": "187",
+    "q": "outfit",
+    "g": "man",
+    "text": "Oversized blazer. Inside it, pyjamas. Always."
+  },
+  {
+    "n": "190",
+    "q": "outfit",
+    "g": "man",
+    "text": "Kurta with pockets. I have never known such power."
+  },
+  {
+    "n": "191",
+    "q": "outfit",
+    "g": "man",
+    "text": "Sunglasses indoors. Not for style. I haven't slept."
+  },
+  {
+    "n": "193",
+    "q": "crime",
+    "g": "nonbinary",
+    "text": "Pressing the 'close door' button when I see someone running."
+  },
+  {
+    "n": "194",
+    "q": "crime",
+    "g": "man",
+    "text": "Taking the hotel slippers. And the pen. And the other pen."
+  },
+  {
+    "n": "195",
+    "q": "crime",
+    "g": "man",
+    "text": "Skipping someone's story because it had twenty-six dots."
+  },
+  {
+    "n": "196",
+    "q": "crime",
+    "g": "woman",
+    "text": "Moving my cousin's bookmark back ten pages. Every day."
+  },
+  {
+    "n": "197",
+    "q": "crime",
+    "g": "man",
+    "text": "Saying 'I just missed your call' while watching it ring."
+  },
+  {
+    "n": "198",
+    "q": "crime",
+    "g": "woman",
+    "text": "Eating the evidence before the birthday photo."
+  },
+  {
+    "n": "199",
+    "q": "crime",
+    "g": "woman",
+    "text": "Using my flatmate's shampoo and refilling it with hope."
+  },
+  {
+    "n": "200",
+    "q": "crime",
+    "g": "woman",
+    "text": "Pretending to sleep so someone else gets the door."
+  },
+  {
+    "n": "201",
+    "q": "crime",
+    "g": "nonbinary",
+    "text": "Adding songs to a party playlist and voting for myself."
+  },
+  {
+    "n": "203",
+    "q": "crime",
+    "g": "man",
+    "text": "Laughing in a library. At a book about silence."
+  },
+  {
+    "n": "204",
+    "q": "crime",
+    "g": "man",
+    "text": "Returning a dabba empty. My aunt has filed a case."
+  },
+  {
+    "n": "205",
+    "q": "date200",
+    "g": "man",
+    "text": "Two cutting chais, one vada pav, and a serious ranking of strangers' dogs."
+  },
+  {
+    "n": "207",
+    "q": "date200",
+    "g": "woman",
+    "text": "Bookshop. We each pick the worst cover. Loser buys kulfi."
+  },
+  {
+    "n": "208",
+    "q": "date200",
+    "g": "man",
+    "text": "Sunset is free. The bhutta is forty rupees. I've done the maths."
+  },
+  {
+    "n": "209",
+    "q": "date200",
+    "g": "woman",
+    "text": "We go to a furniture shop and argue like we've been married nine years."
+  },
+  {
+    "n": "211",
+    "q": "date200",
+    "g": "man",
+    "text": "Photocopy shop. Portraits of our hands. Very romantic."
+  },
+  {
+    "n": "212",
+    "q": "date200",
+    "g": "man",
+    "text": "Two umbrellas, one puddle, zero dignity."
+  },
+  {
+    "n": "213",
+    "q": "date200",
+    "g": "man",
+    "text": "Temple food, long walk, and you tell me your worst haircut."
+  },
+  {
+    "n": "214",
+    "q": "date200",
+    "g": "woman",
+    "text": "A hundred for food, a hundred for the auto we'll both fight over."
+  },
+  {
+    "n": "215",
+    "q": "date200",
+    "g": "nonbinary",
+    "text": "We attend a flat viewing. We are not moving. The agent doesn't know."
+  },
+  {
+    "n": "216",
+    "q": "date200",
+    "g": "woman",
+    "text": "Sugarcane juice and a karaoke battle at a bus stop."
+  },
+  {
+    "n": "218",
+    "q": "mum",
+    "g": "woman",
+    "text": "'They'll say they're listening. They're not listening.'"
+  },
+  {
+    "n": "220",
+    "q": "mum",
+    "g": "nonbinary",
+    "text": "'That's not their real laugh. Wait for the real one.'"
+  },
+  {
+    "n": "221",
+    "q": "mum",
+    "g": "man",
+    "text": "'They were a very cute baby.' That's all. Then silence."
+  },
+  {
+    "n": "222",
+    "q": "mum",
+    "g": "woman",
+    "text": "'Whatever they told you, the scooter was my idea.'"
+  },
+  {
+    "n": "223",
+    "q": "mum",
+    "g": "man",
+    "text": "She won't warn you. She'll ask when you're free in March."
+  },
+  {
+    "n": "225",
+    "q": "mum",
+    "g": "nonbinary",
+    "text": "'They wake up at noon and call it healing.'"
+  },
+  {
+    "n": "227",
+    "q": "mum",
+    "g": "man",
+    "text": "'Have you eaten?' That's the warning. You won't escape."
+  },
+  {
+    "n": "229",
+    "q": "talent",
+    "g": "man",
+    "text": "I can tell which biscuit it is from the sound of the packet."
+  },
+  {
+    "n": "231",
+    "q": "talent",
+    "g": "man",
+    "text": "I can guess the lift's next floor. Wrongly, but with confidence."
+  },
+  {
+    "n": "232",
+    "q": "talent",
+    "g": "man",
+    "text": "I can do every railway station announcement. Your train is late."
+  },
+  {
+    "n": "234",
+    "q": "talent",
+    "g": "man",
+    "text": "I can peel an orange in one piece. I've never been hugged for it."
+  },
+  {
+    "n": "235",
+    "q": "talent",
+    "g": "man",
+    "text": "I can find the one squeaky tile in any house."
+  },
+  {
+    "n": "236",
+    "q": "talent",
+    "g": "nonbinary",
+    "text": "I remember everyone's childhood landline number."
+  },
+  {
+    "n": "239",
+    "q": "talent",
+    "g": "man",
+    "text": "I can fake a phone call so real that I cried once."
+  },
+  {
+    "n": "240",
+    "q": "talent",
+    "g": "man",
+    "text": "I can raise one eyebrow. The other one is jealous."
+  }
 ]
