@@ -24,7 +24,7 @@ To run it on a computer: `npm install`, then `npm run dev`.
 - **Chats are end-to-end encrypted.** Each phone makes an ECDH P-256 key pair. Messages use AES-256-GCM with a key derived for that chat. The server stores ciphertext, and can still see who chats and when. A recovery code, shown once, opens old chats on a new phone. There is no forward secrecy: someone who gets a person's private key could read that person's stored messages. Compare the safety number to rule out an impostor. This has not had an independent security audit.
 - **First replies are not encrypted**, so they can be screened for contact details.
 - **Sample scenes** fill the feed while few people have posted. They come after every real scene, are always marked "Sample" and can't be replied to. Set `samples` to `false` in `public/config.js` to turn them off.
-- **Every scene is reviewed** before it goes up. To change that, set `review_required` to `false` in `public.settings`.
+- **Scenes go up straight away.** A report of nudity, impersonation or someone under 18 hides a scene at once and sends it to the review desk. To check every scene first, set `review_required` to `true` in `public.settings` and update the wording in `src/Legal.tsx` and `src/Onboarding.tsx`.
 
 ## Known limits
 

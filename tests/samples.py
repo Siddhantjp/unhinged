@@ -37,7 +37,8 @@ try:
     m.p.reload();expect(cards.first).to_be_visible(timeout=9000)
     for i in range(20): m.p.locator(".card").nth(i).evaluate("e=>e.scrollIntoView()") if i<m.p.locator(".card").count() else None;m.p.wait_for_timeout(1500)
     print("after",m.p.locator(".count").inner_text(),m.p.locator(".card").count(),m.p.locator(".end h2").inner_text());expect(m.p.locator(".count")).to_have_text("20 of 20");expect(m.p.locator(".end h2")).to_contain_text("That's your 20");m.shot("32end")
-    E={u.n:u.errs for u in(a,m) if u.errs};print("samples passed,",T[0],"checks. page errors:",E);b.close();sys.exit(1 if E else 0)
+    sql("update settings set value='false' where key='review_required'");c=U(b,"Chitra","Woman","Men");c.join();c.join2();c.record("Reveal on match");ok("goes up unreviewed",sql("select status from scenes order by created_at desc limit 1")=="live");expect(c.p.get_by_text("Your scene is up")).to_be_visible()
+    E={u.n:u.errs for u in(a,m,c) if u.errs};print("samples passed,",T[0],"checks. page errors:",E);b.close();sys.exit(1 if E else 0)
 except Exception as x:
     import traceback;tb=traceback.extract_tb(x.__traceback__);print("FAIL line",[t.lineno for t in tb if "walk" in t.filename],str(x)[:700])
     for u in [v for v in globals().values() if isinstance(v,U)]:

@@ -28,5 +28,6 @@ server-port = 3001
 Q
 ( setsid $S/postgrest /tmp/prest.conf >/tmp/prest.log 2>&1 & )
 ( cd $R && SECRET=$SECRET setsid node tests/storage-shim.mjs >/tmp/shim.log 2>&1 & )
-sleep 2; psql -qU postgres -c "insert into public.invites values ('PILOT',1000,'tests')"; curl -s -o /dev/null -w "gateway %{http_code}\n" http://127.0.0.1:54321/auth/v1/health
+sleep 2; psql -qU postgres -c "update public.settings set value = 'true' where key = 'review_required'" # the walkthrough covers the review desk
+psql -qU postgres -c "insert into public.invites values ('PILOT',1000,'tests')"; curl -s -o /dev/null -w "gateway %{http_code}\n" http://127.0.0.1:54321/auth/v1/health
 for i in 1 2 3; do curl -s -o /dev/null -X POST http://127.0.0.1:54321/auth/v1/signup -H "content-type: application/json" -d "{\"email\":\"warm$i@test.dev\",\"password\":\"correct-horse-9\"}"; done

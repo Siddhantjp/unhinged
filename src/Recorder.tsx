@@ -52,7 +52,7 @@ export function Recorder({ start: startWith, first, onClose, onDone }: { start?:
     <button className="icon back" disabled={!!busy} onClick={again} aria-label="Record again"><Icon n="back" /></button><Sign small>{q.text}</Sign>
     <div className="choose"><h2>How do you want to appear?</h2><div className="two"><button aria-pressed={face === 'show'} disabled={!!busy} onClick={() => setFace('show')}><b>Show my face</b>Everyone sees you.</button>
       <button aria-pressed={face === 'reveal'} disabled={!!busy || !take.blur} onClick={() => setFace('reveal')}><b>Reveal on match</b>{take.blur ? 'Blurred until you match.' : "This phone can't blur video."}</button></div>
-      {face === 'reveal' && <p className="hint">Your voice isn't disguised, so someone may still know it's you. A reviewer sees the clear copy.</p>}{bad && <p className="err" role="alert">{bad}</p>}
+      {face === 'reveal' && <p className="hint">Your voice isn't disguised, so someone may still know it's you. If it's reported, a reviewer sees the clear copy.</p>}{bad && <p className="err" role="alert">{bad}</p>}
       <button className="go" disabled={!face || !!busy} onClick={post}>{busy || 'Post scene'}</button></div></main>
   return <main className="shoot"><button className="icon back" onClick={() => { stop.current(); off(); setQ(null); setCam('off') }} aria-label="Back to questions"><Icon n="back" /></button><Sign small>{q.text}</Sign>
     {cam === 'on' && <video ref={live} className="mirror" muted playsInline />}

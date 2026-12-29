@@ -3,7 +3,7 @@
 create schema if not exists private;
 
 create table public.settings (key text primary key, value text not null);
-insert into public.settings values ('review_required','true'),('daily_scenes','20'),('daily_replies','5');
+insert into public.settings values ('review_required','false'),('daily_scenes','20'),('daily_replies','5');
 create table public.invites (code text primary key check (code = upper(code)), uses_left int not null check (uses_left >= 0), note text, created_at timestamptz not null default now());
 create table public.admins (user_id uuid primary key references auth.users on delete cascade);
 create table public.questions (id text primary key, cat text not null, text text not null);

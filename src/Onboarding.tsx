@@ -40,7 +40,7 @@ export function Join() {
         <label>Invite code<input id="invite" value={invite} autoCapitalize="characters" autoComplete="off" onChange={e => setInvite(e.target.value)} /></label>
         <label className="tick"><input id="ok1" type="checkbox" checked={ok1} onChange={e => setOk1(e.target.checked)} />I'm {MIN_AGE} or older and I'll follow the rules.</label>
         <label className="tick"><input id="ok2" type="checkbox" checked={ok2} onChange={e => setOk2(e.target.checked)} />Use my details to run my profile and choose who I see.</label>
-        <label className="tick"><input id="ok3" type="checkbox" checked={ok3} onChange={e => setOk3(e.target.checked)} />Store my videos, and let a reviewer watch them before they go up.</label>
+        <label className="tick"><input id="ok3" type="checkbox" checked={ok3} onChange={e => setOk3(e.target.checked)} />Store my videos, show them to other members, and let a reviewer watch any that get reported.</label>
         <button type="button" className="link" onClick={() => setLegal(true)}>Read the rules and privacy notes</button></>}
       {err && <p className="err" role="alert">{err}</p>}<button className="go" disabled={busy}>{step === 3 ? (busy ? 'One moment' : 'Agree and join') : 'Continue'}</button>
     </form>{legal && <Legal onClose={() => setLegal(false)} />}</main>
